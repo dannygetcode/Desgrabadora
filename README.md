@@ -14,9 +14,9 @@ Los pasos 3 y 4 se preguntan durante la ejecución (`s/n`).
 
 ## Requisitos
 
-- Python 3.8 o superior
+- Python 3.10 o superior
 - [FFmpeg](https://ffmpeg.org/download.html) instalado y en el `PATH`
-- [Demucs](https://github.com/facebookresearch/demucs), solo si se quiere aislar la voz (`pip install demucs`)
+- [Demucs](https://github.com/facebookresearch/demucs), solo si se quiere aislar la voz (ver instalación)
 - GPU con CUDA (opcional, para transcribir más rápido)
 
 ## Instalación
@@ -31,6 +31,12 @@ pip install -e .
 ```
 
 Con esto queda disponible el comando `desgrabador`.
+
+Para poder aislar la voz, instalar también Demucs:
+
+```bash
+pip install -e ".[voz]"
+```
 
 ## Uso
 

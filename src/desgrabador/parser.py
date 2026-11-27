@@ -13,15 +13,9 @@ def transcribe_audio(
     Transcribe con Whisper, soporta modelo, idioma, temperatura y device.
     """
     model = whisper.load_model(model_size, device=device)
-    result = model.transcribe(
+    return model.transcribe(
         str(audio_path), language=language, temperature=[temperature]
     )
-    result = model.transcribe(
-         str(audio_path),
-         language=language,
-         temperature=[temperature]
-    )
-    return result
 
 
 def save_as_txt(transcript: str, output_path: Path) -> None:
