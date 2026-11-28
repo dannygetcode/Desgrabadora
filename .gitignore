@@ -11,3 +11,11 @@ __pycache__/
 .idea/
 # Sistema
 .DS_Store
+
+# Audios del benchmark (se generan con bench/generar_audio.ps1)
+bench/audios/
+# Salidas de la herramienta
+transcripciones/
+.venv/
+.pytest_cache/
+.ruff_cache/

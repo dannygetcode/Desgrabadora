@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1480" height="700" viewBox="0 0 1480 700">
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L11,6 L1,11" fill="none" stroke="#111111" stroke-width="1.4"/></marker>
+<marker id="filled" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1.5 L11,6 L1,10.5 Z" fill="#111111"/></marker>
+<marker id="hollow" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L15,8 L1,15 Z" fill="#fff" stroke="#111111" stroke-width="1.3"/></marker>
+<marker id="diamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#111111"/></marker>
+<marker id="odiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#fff" stroke="#111111" stroke-width="1.2"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="60" cy="132" r="12" fill="#fff" stroke="#111111" stroke-width="1.5"/>
+<polyline points="60,144 60,178" fill="none" stroke="#111111" stroke-width="1.50"/>
+<polyline points="38,156 82,156" fill="none" stroke="#111111" stroke-width="1.50"/>
+<polyline points="40,206 60,178 80,206" fill="none" stroke="#111111" stroke-width="1.50"/>
+<text x="60.0" y="226.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="14.5" font-weight="normal" text-anchor="middle" fill="#111111">Usuario</text>
+<rect x="130" y="50" width="300" height="560" rx="0" fill="none" stroke="#111111" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="142.0" y="72.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="14.5" font-weight="normal" text-anchor="start" fill="#111111">Entradas</text>
+<rect x="150" y="100" width="260" height="90" rx="0" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+<rect x="384" y="108" width="16" height="20" fill="#FFFFFF" stroke="#111111" stroke-width="1.1"/>
+<rect x="380" y="112" width="8" height="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.1"/>
+<rect x="380" y="120" width="8" height="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.1"/>
+<text x="280.0" y="120.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«component»</text>
+<text x="280.0" y="139.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">cli.py</text>
+<text x="280.0" y="158.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">desgrabador clase.mp4</text>
+<text x="280.0" y="177.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">varios archivos, sin preguntas</text>
+<rect x="150" y="300" width="260" height="110" rx="0" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+<rect x="384" y="308" width="16" height="20" fill="#FFFFFF" stroke="#111111" stroke-width="1.1"/>
+<rect x="380" y="312" width="8" height="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.1"/>
+<rect x="380" y="320" width="8" height="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.1"/>
+<text x="280.0" y="330.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«component»</text>
+<text x="280.0" y="349.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">web/app.py</text>
+<text x="280.0" y="368.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">FastAPI en 127.0.0.1</text>
+<text x="280.0" y="387.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">subida, SSE y descargas</text>
+<rect x="150" y="470" width="260" height="90" rx="0" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+<rect x="384" y="478" width="16" height="20" fill="#FFFFFF" stroke="#111111" stroke-width="1.1"/>
+<rect x="380" y="482" width="8" height="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.1"/>
+<rect x="380" y="490" width="8" height="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.1"/>
+<text x="280.0" y="490.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«component»</text>
+<text x="280.0" y="509.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">GestorTrabajos</text>
+<text x="280.0" y="528.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">cola de un hilo,</text>
+<text x="280.0" y="547.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">el modelo queda cargado</text>
+<rect x="480" y="50" width="560" height="560" rx="0" fill="none" stroke="#111111" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="492.0" y="72.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="14.5" font-weight="normal" text-anchor="start" fill="#111111">Núcleo (src/desgrabador)</text>
+<rect x="510" y="100" width="240" height="90" rx="0" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+<rect x="724" y="108" width="16" height="20" fill="#FFFFFF" stroke="#111111" stroke-width="1.1"/>
+<rect x="720" y="112" width="8" height="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.1"/>
+<rect x="720" y="120" width="8" height="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.1"/>
+<text x="630.0" y="120.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«component»</text>
+<text x="630.0" y="139.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">pipeline.py</text>
+<text x="630.0" y="158.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">obtener, preparar,</text>
+<text x="630.0" y="177.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">transcribir, exportar</text>
+<rect x="780" y="100" width="230" height="80" rx="0" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+<rect x="984" y="108" width="16" height="20" fill="#FFFFFF" stroke="#111111" stroke-width="1.1"/>
+<rect x="980" y="112" width="8" height="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.1"/>
+<rect x="980" y="120" width="8" height="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.1"/>
+<text x="895.0" y="125.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«component»</text>
+<text x="895.0" y="144.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">fuentes.py</text>
+<text x="895.0" y="163.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">archivo o enlace (yt-dlp)</text>
+<rect x="780" y="220" width="230" height="80" rx="0" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+<rect x="984" y="228" width="16" height="20" fill="#FFFFFF" stroke="#111111" stroke-width="1.1"/>
+<rect x="980" y="232" width="8" height="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.1"/>
+<rect x="980" y="240" width="8" height="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.1"/>
+<text x="895.0" y="235.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«component»</text>
+<text x="895.0" y="254.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">audio.py</text>
+<text x="895.0" y="273.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">FFmpeg una pasada</text>
+<text x="895.0" y="292.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">a float32 16 kHz</text>
+<rect x="780" y="340" width="230" height="90" rx="0" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+<rect x="984" y="348" width="16" height="20" fill="#FFFFFF" stroke="#111111" stroke-width="1.1"/>
+<rect x="980" y="352" width="8" height="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.1"/>
+<rect x="980" y="360" width="8" height="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.1"/>
+<text x="895.0" y="360.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«component»</text>
+<text x="895.0" y="379.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">motor.py</text>
+<text x="895.0" y="398.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">faster-whisper int8</text>
+<text x="895.0" y="417.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">lotes de 4 y VAD</text>
+<rect x="780" y="470" width="230" height="90" rx="0" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+<rect x="984" y="478" width="16" height="20" fill="#FFFFFF" stroke="#111111" stroke-width="1.1"/>
+<rect x="980" y="482" width="8" height="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.1"/>
+<rect x="980" y="490" width="8" height="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.1"/>
+<text x="895.0" y="490.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«component»</text>
+<text x="895.0" y="509.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">exportar.py</text>
+<text x="895.0" y="528.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">TXT, SRT, VTT, JSON</text>
+<text x="895.0" y="547.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">cortes de subtítulos</text>
+<rect x="510" y="300" width="240" height="80" rx="0" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+<text x="630.0" y="315.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«datos»</text>
+<text x="630.0" y="334.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">modelos.py</text>
+<text x="630.0" y="353.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">Opciones, Segmento,</text>
+<text x="630.0" y="372.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">Transcripcion</text>
+<rect x="1090" y="50" width="360" height="560" rx="0" fill="none" stroke="#111111" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="1102.0" y="72.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="14.5" font-weight="normal" text-anchor="start" fill="#111111">Externos</text>
+<rect x="1110" y="100" width="320" height="80" rx="0" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+<text x="1270.0" y="125.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«librería»</text>
+<text x="1270.0" y="144.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">yt-dlp</text>
+<text x="1270.0" y="163.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">YouTube, Vimeo, Drive...</text>
+<rect x="1110" y="220" width="320" height="80" rx="0" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+<text x="1270.0" y="245.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«ejecutable»</text>
+<text x="1270.0" y="264.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">FFmpeg</text>
+<text x="1270.0" y="283.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">programa del sistema</text>
+<rect x="1110" y="340" width="320" height="90" rx="0" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+<text x="1270.0" y="360.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«modelo»</text>
+<text x="1270.0" y="379.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">Modelo Whisper</text>
+<text x="1270.0" y="398.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">CTranslate2, se descarga</text>
+<text x="1270.0" y="417.7" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">una vez y queda en caché</text>
+<path d="M1110,470 H1414 L1430,486 V560 H1110 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+<path d="M1414,470 V486 H1430" fill="none" stroke="#111111" stroke-width="1.2"/>
+<text x="1270.0" y="500.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="12.5" font-weight="normal" text-anchor="middle" fill="#111111">«carpeta»</text>
+<text x="1270.0" y="519.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111111">transcripciones/</text>
+<text x="1270.0" y="538.2" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="middle" fill="#111111">clase.txt, clase.srt, ...</text>
+<polyline points="90,145 150,145" fill="none" stroke="#111111" stroke-width="1.30" marker-end="url(#open)"/>
+<polyline points="75,230 75,355 150,355" fill="none" stroke="#111111" stroke-width="1.30" marker-end="url(#open)"/>
+<text x="80.0" y="290.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.0" font-weight="normal" text-anchor="start" fill="#111111">navegador</text>
+<polyline points="280,410 280,470" fill="none" stroke="#111111" stroke-width="1.30" marker-end="url(#open)"/>
+<polyline points="410,145 510,145" fill="none" stroke="#111111" stroke-width="1.30" marker-end="url(#open)"/>
+<polyline points="410,515 460,515 460,170 510,170" fill="none" stroke="#111111" stroke-width="1.30" marker-end="url(#open)"/>
+<polyline points="750,130 780,130" fill="none" stroke="#111111" stroke-width="1.30" marker-end="url(#open)"/>
+<polyline points="765,145 765,260 780,260" fill="none" stroke="#111111" stroke-width="1.30" marker-end="url(#open)"/>
+<polyline points="765,260 765,385 780,385" fill="none" stroke="#111111" stroke-width="1.30" marker-end="url(#open)"/>
+<polyline points="765,385 765,515 780,515" fill="none" stroke="#111111" stroke-width="1.30" marker-end="url(#open)"/>
+<polyline points="630,190 630,300" fill="none" stroke="#111111" stroke-width="1.30" stroke-dasharray="6 4" marker-end="url(#open)"/>
+<text x="640.0" y="245.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.0" font-weight="normal" text-anchor="start" fill="#111111">«use»</text>
+<polyline points="1010,140 1110,140" fill="none" stroke="#111111" stroke-width="1.30" marker-end="url(#open)"/>
+<polyline points="1010,260 1110,260" fill="none" stroke="#111111" stroke-width="1.30" marker-end="url(#open)"/>
+<rect x="1043.5" y="237.0" width="33.0" height="17.0" fill="#fff"/>
+<text x="1060.0" y="248.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.0" font-weight="normal" text-anchor="middle" fill="#111111">pipe</text>
+<polyline points="1010,385 1110,385" fill="none" stroke="#111111" stroke-width="1.30" marker-end="url(#open)"/>
+<polyline points="1010,515 1110,515" fill="none" stroke="#111111" stroke-width="1.30" marker-end="url(#open)"/>
+<rect x="1033.3" y="492.0" width="53.3" height="17.0" fill="#fff"/>
+<text x="1060.0" y="503.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.0" font-weight="normal" text-anchor="middle" fill="#111111">escribe</text>
+<text x="740.0" y="686.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.0" font-weight="normal" text-anchor="middle" fill="#444444">Diagrama de componentes. El CLI y la web comparten el mismo núcleo; el motor se puede reemplazar en las pruebas.</text>
+</svg>

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Desgrabador</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%231b1a17'/%3E%3Cpath d='M4 5h8M4 8h6M4 11h7' stroke='%23f7f5f0' stroke-width='1.5'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/estilos.css">
+</head>
+<body>
+  <header class="barra">
+    <div class="marca">Desgrabador <span class="version" id="version"></span></div>
+    <div class="estado-sistema" id="estado-sistema">Conectando…</div>
+  </header>
+
+  <div class="espacio">
+    <aside class="panel-lateral">
+      <form id="formulario" novalidate>
+        <h2 class="titulo-seccion">Nueva transcripción</h2>
+
+        <div class="pestanas" role="tablist">
+          <button type="button" role="tab" class="pestana activa" data-fuente="archivo" aria-selected="true">Archivo</button>
+          <button type="button" role="tab" class="pestana" data-fuente="enlace" aria-selected="false">Enlace</button>
+        </div>
+
+        <label class="zona" id="zona" for="archivo">
+          <input type="file" id="archivo" name="archivo" accept="audio/*,video/*,.mkv,.opus">
+          <span class="zona-texto" id="zona-texto">Arrastra un audio o video aquí<br><span class="enlace-falso">o elige un archivo</span></span>
+          <span class="zona-ayuda">MP3, M4A, WAV, MP4, MKV, MOV, WEBM y más</span>
+        </label>
+
+        <div class="campo oculto" id="campo-enlace">
+          <label for="enlace">Enlace</label>
+          <input type="url" id="enlace" name="enlace" placeholder="https://www.youtube.com/watch?v=…" autocomplete="off">
+          <p class="ayuda">YouTube, Vimeo, Drive y otros sitios compatibles con yt-dlp.</p>
+        </div>
+
+        <div class="campo">
+          <label for="modelo">Modelo</label>
+          <select id="modelo" name="modelo">
+            <option value="tiny">tiny · el más rápido, borrador</option>
+            <option value="base">base · rápido</option>
+            <option value="small" selected>small · equilibrado</option>
+            <option value="medium">medium · más preciso, lento</option>
+            <option value="large-v3-turbo">large-v3-turbo · muy preciso</option>
+            <option value="large-v3">large-v3 · máxima precisión</option>
+          </select>
+        </div>
+
+        <div class="campo">
+          <label for="idioma">Idioma del audio</label>
+          <select id="idioma" name="idioma">
+            <option value="auto">Detectar automáticamente</option>
+            <option value="es">Español</option>
+            <option value="en">Inglés</option>
+            <option value="pt">Portugués</option>
+            <option value="fr">Francés</option>
+            <option value="it">Italiano</option>
+            <option value="de">Alemán</option>
+          </select>
+        </div>
+
+        <fieldset class="campo">
+          <legend>Formatos</legend>
+          <div class="formatos">
+            <label><input type="checkbox" name="formatos" value="txt" checked> TXT</label>
+            <label><input type="checkbox" name="formatos" value="srt" checked> SRT</label>
+            <label><input type="checkbox" name="formatos" value="vtt"> VTT</label>
+            <label><input type="checkbox" name="formatos" value="json"> JSON</label>
+          </div>
+        </fieldset>
+
+        <label class="interruptor">
+          <input type="checkbox" name="mejorar" value="true">
+          <span>Limpiar ruido de fondo<small>Útil en grabaciones con ventilador, tráfico o eco.</small></span>
+        </label>
+
+        <button type="submit" class="boton-principal" id="enviar">Transcribir</button>
+        <p class="error-formulario" id="error-formulario" role="alert"></p>
+      </form>
+
+      <section class="historial">
+        <h2 class="titulo-seccion">En esta sesión</h2>
+        <ol id="historial" class="lista-historial"><li class="vacio">Todavía no hay transcripciones.</li></ol>
+      </section>
+    </aside>
+
+    <main class="documento" id="documento" aria-live="polite">
+      <div class="vacio-documento" id="vacio">
+        <p class="vacio-titulo">La transcripción aparecerá aquí, frase por frase, mientras se procesa.</p>
+        <ul>
+          <li>Todo se procesa en tu equipo: el audio no sale de tu computador.</li>
+          <li>Los archivos también se guardan en <code id="carpeta">transcripciones/</code>.</li>
+          <li>Desde la terminal: <code>desgrabador clase.mp4 -f txt srt</code></li>
+        </ul>
+      </div>
+
+      <article class="oculto" id="vista">
+        <header class="cabecera-doc">
+          <div>
+            <h1 id="titulo-doc"></h1>
+            <dl class="datos" id="datos"></dl>
+          </div>
+          <div class="acciones" id="acciones"></div>
+        </header>
+        <div class="progreso" id="progreso">
+          <div class="progreso-barra"><span id="barra"></span></div>
+          <p id="etapa">En cola…</p>
+        </div>
+        <ol class="transcripcion" id="transcripcion"></ol>
+      </article>
+    </main>
+  </div>
+
+  <script src="/static/app.js" type="module"></script>
+</body>
+</html>

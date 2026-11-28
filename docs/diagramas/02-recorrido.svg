@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1360" height="700" viewBox="0 0 1360 700">
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L11,6 L1,11" fill="none" stroke="#111111" stroke-width="1.4"/></marker>
+<marker id="filled" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1.5 L11,6 L1,10.5 Z" fill="#111111"/></marker>
+<marker id="hollow" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="16" markerHeight="16" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,1 L15,8 L1,15 Z" fill="#fff" stroke="#111111" stroke-width="1.3"/></marker>
+<marker id="diamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#111111"/></marker>
+<marker id="odiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="20" markerHeight="12" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+<path d="M1,6 L10,1 L19,6 L10,11 Z" fill="#fff" stroke="#111111" stroke-width="1.2"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="40" y="50" width="380" height="250" rx="0" fill="#fff" stroke="#111111" stroke-width="1.2"/>
+<rect x="40" y="50" width="380" height="30" rx="0" fill="#FFFFFF" stroke="#111111" stroke-width="1.2"/>
+<text x="50" y="70" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="14.5" fill="#111111"><tspan font-weight="bold">1. Obtener</tspan><tspan font-style="italic"> (fuentes.py)</tspan></text>
+<rect x="55" y="95" width="350" height="82" rx="0" fill="#FAFAFA" stroke="#BBBBBB" stroke-width="1"/>
+<text x="63.0" y="114.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">clase.mp4</text>
+<text x="63.0" y="131.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">https://youtu.be/...</text>
+<text x="63.0" y="148.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">  -&gt; yt-dlp: solo la pista</text>
+<text x="63.0" y="165.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">     de audio, sin convertir</text>
+<text x="55.0" y="225.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">Valida que exista y que el formato</text>
+<text x="55.0" y="243.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">sea de audio o video.</text>
+<rect x="490" y="50" width="380" height="250" rx="0" fill="#fff" stroke="#111111" stroke-width="2.2"/>
+<rect x="490" y="50" width="380" height="30" rx="0" fill="#FFFFFF" stroke="#111111" stroke-width="2.2"/>
+<text x="500" y="70" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="14.5" fill="#111111"><tspan font-weight="bold">2. Preparar</tspan><tspan font-style="italic"> (audio.py)</tspan></text>
+<rect x="505" y="95" width="350" height="65" rx="0" fill="#FAFAFA" stroke="#BBBBBB" stroke-width="1"/>
+<text x="513.0" y="114.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">ffmpeg -i clase.mp4 -vn</text>
+<text x="513.0" y="131.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">  -ac 1 -ar 16000 -f s16le -</text>
+<text x="513.0" y="148.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">-&gt; float32 en memoria</text>
+<text x="505.0" y="205.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">Una sola pasada, sin archivos</text>
+<text x="505.0" y="223.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">intermedios. Sin loudnorm: no</text>
+<text x="505.0" y="241.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">mejoraba el WER y costaba ~6 s.</text>
+<rect x="940" y="50" width="380" height="250" rx="0" fill="#fff" stroke="#111111" stroke-width="2.2"/>
+<rect x="940" y="50" width="380" height="30" rx="0" fill="#FFFFFF" stroke="#111111" stroke-width="2.2"/>
+<text x="950" y="70" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="14.5" fill="#111111"><tspan font-weight="bold">3. Transcribir</tspan><tspan font-style="italic"> (motor.py)</tspan></text>
+<text x="955.0" y="105.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">El detector de voz (VAD) corta el</text>
+<text x="955.0" y="123.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">audio y salta los silencios.</text>
+<text x="955.0" y="141.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111"></text>
+<text x="955.0" y="159.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">Trozos de ~30 s, de 4 en 4,</text>
+<text x="955.0" y="177.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">con pesos int8 en CPU.</text>
+<text x="955.0" y="195.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111"></text>
+<text x="955.0" y="213.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">Marcas por palabra solo si se</text>
+<text x="955.0" y="231.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">piden SRT, VTT o JSON.</text>
+<rect x="940" y="400" width="380" height="250" rx="0" fill="#fff" stroke="#111111" stroke-width="2.2"/>
+<rect x="940" y="400" width="380" height="30" rx="0" fill="#FFFFFF" stroke="#111111" stroke-width="2.2"/>
+<text x="950" y="420" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="14.5" fill="#111111"><tspan font-weight="bold">4. Subtitular</tspan><tspan font-style="italic"> (exportar.py)</tspan></text>
+<rect x="955" y="445" width="350" height="65" rx="0" fill="#FAFAFA" stroke="#BBBBBB" stroke-width="1"/>
+<text x="963.0" y="464.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">00:00:00,000 --&gt; 00:00:03,200</text>
+<text x="963.0" y="481.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">Buenas tardes a todos y</text>
+<text x="963.0" y="498.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">bienvenidos a esta sesión</text>
+<text x="955.0" y="555.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">Hasta 2 líneas de 42 caracteres y</text>
+<text x="955.0" y="573.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">6 s por bloque, cortando en la</text>
+<text x="955.0" y="591.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">puntuación, sin palabras sueltas.</text>
+<rect x="490" y="400" width="380" height="250" rx="0" fill="#fff" stroke="#111111" stroke-width="2.2"/>
+<rect x="490" y="400" width="380" height="30" rx="0" fill="#FFFFFF" stroke="#111111" stroke-width="2.2"/>
+<text x="500" y="420" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="14.5" fill="#111111"><tspan font-weight="bold">5. Exportar</tspan><tspan font-style="italic"> (exportar.py)</tspan></text>
+<rect x="505" y="445" width="350" height="82" rx="0" fill="#FAFAFA" stroke="#BBBBBB" stroke-width="1"/>
+<text x="513.0" y="464.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">transcripciones/</text>
+<text x="513.0" y="481.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">  Clase 3.txt</text>
+<text x="513.0" y="498.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">  Clase 3.srt</text>
+<text x="513.0" y="515.0" font-family="Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" font-weight="normal" text-anchor="start" fill="#111111">  Clase 3 (2).srt  &lt;- no pisa</text>
+<text x="505.0" y="575.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">TXT, SRT, VTT y JSON con nombres</text>
+<text x="505.0" y="593.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#111111">seguros en cualquier sistema.</text>
+<polyline points="420,175 490,175" fill="none" stroke="#111111" stroke-width="1.30" marker-end="url(#filled)"/>
+<polyline points="870,175 940,175" fill="none" stroke="#111111" stroke-width="1.30" marker-end="url(#filled)"/>
+<polyline points="1130,300 1130,400" fill="none" stroke="#111111" stroke-width="1.30" marker-end="url(#filled)"/>
+<polyline points="940,525 870,525" fill="none" stroke="#111111" stroke-width="1.30" marker-end="url(#filled)"/>
+<text x="680.0" y="686.0" font-family="'Liberation Serif','Times New Roman',Times,serif" font-size="13.0" font-weight="normal" text-anchor="middle" fill="#444444">Recorrido de un archivo. Cada etapa emite eventos de progreso que muestran el CLI y la web.</text>
+</svg>
